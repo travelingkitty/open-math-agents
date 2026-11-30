@@ -62,6 +62,18 @@ def build_points(name, namespace, definitions, group_size):
     return groups
 
 
+def large_hex_nat(digits):
+    """Write a residue as a balanced sum of hexadecimal chunks in Lean."""
+    width = 4096
+    if len(digits) <= width:
+        return '0x' + digits
+    blocks = (len(digits) + width - 1) // width
+    lower = (blocks // 2) * width
+    high_term = large_hex_nat(digits[:-lower])
+    low_term = large_hex_nat(digits[-lower:])
+    return f'(({high_term} <<< {4 * lower}) + {low_term})'
+
+
 def verify_row(k,n,group_size=None):
     # Very large prime witnesses only retain the residues used by the proof.
     spacing = max(1,135000000//n) if n >= 300000 else 256
@@ -72,7 +84,12 @@ def verify_row(k,n,group_size=None):
     definitions = [f'import CheckpointArithmetic\n\nnamespace {ns}\n',f'def p0 : Nat := 3^{k} % ({k}*2^{n}+1)']
     checks=[]; previous=0
     for j,(step,value) in enumerate(points,1):
-        lit = f'{k} <<< {n}' if step==n-1 else '0x'+value
+        if step == n-1:
+            lit = f'{k} <<< {n}'
+        elif n >= 300000:
+            lit = large_hex_nat(value)
+        else:
+            lit = '0x' + value
         definitions.append(f'def p{j} : Nat := {lit}')
         checks.append((step-previous,f's{j}'))
         previous=step

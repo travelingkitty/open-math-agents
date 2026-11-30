@@ -19,6 +19,8 @@ ALLOWED_AXIOMS = {'propext', 'Classical.choice', 'Quot.sound'}
 
 def check_module(lean, module, directory, output, env):
     command = [lean, '-j', '1', '-o', str(output / (module + '.olean')), module + '.lean']
+    if module in {'ExtendedPrimeTable', 'PublishedWitnessCSV'}:
+        command.insert(1, '-DElab.async=false')
     result = subprocess.run(command, cwd=directory, env=env, text=True,
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
     if result.returncode or 'sorryAx' in result.stdout or 'error:' in result.stdout:
