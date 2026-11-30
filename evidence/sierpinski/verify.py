@@ -1,6 +1,7 @@
 """Replay the Sierpiński witness table with the pinned Lean kernel."""
 
 import argparse
+import csv
 from hashlib import sha256
 import json
 import os
@@ -42,6 +43,38 @@ def audit(report, name):
     match = re.search(re.escape("'" + name + "' depends on axioms: ") + r'\[([^\]]*)\]', report)
     if match is None or not set(match.group(1).split(', ')) <= ALLOWED_AXIOMS:
         raise SystemExit(f'Missing or unexpected axiom report for {name}.')
+
+
+
+def check_csv(lean, source, expected_count, directory, output, env):
+    with source.open(newline='') as fp:
+        table = csv.DictReader(fp)
+        if table.fieldnames != ['k', 'n', 'base']:
+            raise SystemExit('Unexpected witness CSV columns.')
+        records = [(int(row['k']), int(row['n']), int(row['base'])) for row in table]
+    if (len(records) != expected_count or len({k for k, _, _ in records}) != expected_count
+            or any(k < 1 or n < 1 or base != 3 for k, n, base in records)):
+        raise SystemExit('Witness CSV does not contain the expected distinct base-three rows.')
+    literal = '[' + ', '.join(f'({k}, {n})' for k, n, _ in records) + ']'
+    proof = '''import ExtendedPrimeTable
+
+namespace PublishedWitnessCSV
+def rows : List (Nat × Nat) := ROWS
+private theorem listed :
+    rows.all (fun p => ProthFold.Extension.rows.contains p) = true := by decide +kernel
+theorem complete :
+    ProthFold.Extension.rows.all (fun p => rows.contains p) = true := by decide +kernel
+theorem primeFromCSV : ∀ r ∈ rows, (r.1*2^r.2+1).Prime := by
+  intro r hr
+  apply ProthFold.Extension.allPrimes r
+  simpa using List.all_eq_true.mp listed r hr
+end PublishedWitnessCSV
+#print axioms PublishedWitnessCSV.primeFromCSV
+'''
+    (directory / 'PublishedWitnessCSV.lean').write_text(proof.replace('ROWS', literal))
+    report = check_module(lean, 'PublishedWitnessCSV', directory, output, env)
+    audit(report, 'PublishedWitnessCSV.primeFromCSV')
+    return report
 
 
 def main():
@@ -88,6 +121,7 @@ def main():
         for theorem in ('allPrimes', 'all156_of_remaining'):
             audit(report, 'ProthFold.Extension.' + theorem)
         print(report, end='')
+        print(check_csv(lean, root / 'witnesses.csv', info['total'], work, build, env), end='')
         print(f"Verified {info['total']} distinct prime witnesses. {156-info['total']} coefficients remain.")
 
 

@@ -6,12 +6,15 @@ import Checkpoint25819
 import Checkpoint7013
 import Checkpoint27923
 import Checkpoint74269
+import Checkpoint48833
+import Checkpoint39781
+import Checkpoint60541
 
 namespace ProthFold.Extension
 
-def newRows : List (Nat × Nat) := [(60443, 95901), (46471, 96640), (46187, 104907), (25819, 111842), (7013, 126113), (27923, 158625), (74269, 167546)]
+def newRows : List (Nat × Nat) := [(60443, 95901), (46471, 96640), (46187, 104907), (25819, 111842), (7013, 126113), (27923, 158625), (74269, 167546), (48833, 167897), (39781, 176088), (60541, 176340)]
 def rows : List (Nat × Nat) := ProthFold.allRows ++ newRows
-def remaining : List Nat := [4847, 5359, 10223, 19249, 27653, 28433, 33661, 34999, 39781, 44131, 46157, 48833, 54767, 59569, 60541, 65567, 69109]
+def remaining : List Nat := [4847, 5359, 10223, 19249, 27653, 28433, 33661, 34999, 44131, 46157, 54767, 59569, 65567, 69109]
 
 private theorem addRow {p : Nat × Nat} {ps : List (Nat × Nat)} (hp : Valid p)
     (hs : ∀ r ∈ ps, Valid r) : ∀ r ∈ p :: ps, Valid r := by
@@ -20,7 +23,7 @@ private theorem addRow {p : Nat × Nat} {ps : List (Nat × Nat)} (hp : Valid p)
   · exact he ▸ hp
   · exact hs r ht
 
-private theorem validNew : ∀ r ∈ newRows, Valid r := (addRow ProthCheckpoint.K60443.valid (addRow ProthCheckpoint.K46471.valid (addRow ProthCheckpoint.K46187.valid (addRow ProthCheckpoint.K25819.valid (addRow ProthCheckpoint.K7013.valid (addRow ProthCheckpoint.K27923.valid (addRow ProthCheckpoint.K74269.valid (fun _ h => by simp at h))))))))
+private theorem validNew : ∀ r ∈ newRows, Valid r := (addRow ProthCheckpoint.K60443.valid (addRow ProthCheckpoint.K46471.valid (addRow ProthCheckpoint.K46187.valid (addRow ProthCheckpoint.K25819.valid (addRow ProthCheckpoint.K7013.valid (addRow ProthCheckpoint.K27923.valid (addRow ProthCheckpoint.K74269.valid (addRow ProthCheckpoint.K48833.valid (addRow ProthCheckpoint.K39781.valid (addRow ProthCheckpoint.K60541.valid (fun _ h => by simp at h)))))))))))
 
 theorem allPrimes : ∀ r ∈ rows, (r.1*2^r.2+1).Prime := by
   intro r hr
@@ -28,8 +31,8 @@ theorem allPrimes : ∀ r ∈ rows, (r.1*2^r.2+1).Prime := by
   · exact ProthFold.allVerifiedPrimes r ho
   · exact ProthFold.prime_of_valid (validNew r hn)
 
-theorem rowCount : rows.length = 139 := by decide +kernel
-theorem remainingCount : remaining.length = 17 := by decide +kernel
+theorem rowCount : rows.length = 142 := by decide +kernel
+theorem remainingCount : remaining.length = 14 := by decide +kernel
 theorem coefficientsDistinct : (rows.map Prod.fst).Nodup := by decide +kernel
 theorem allWitnessesListed : rows.all (fun r => ProthFold.all156.contains r.1) = true := by decide +kernel
 theorem exactRemainder :
