@@ -1,0 +1,157 @@
+k,n,residue_mod_72,proth_base,verification,exponent_source,lean_kernel_prime_proof
+383,6393,57,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+1643,1465,25,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+2897,9715,67,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+3061,33288,24,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+3443,3137,41,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+3829,1230,6,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+4847,3321063,63,,published prime record; residue checked locally,https://oeis.org/A046067/b046067.txt,pending
+4861,2492,44,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+5297,50011,43,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+5359,5054502,30,,published prime record; residue checked locally,https://oeis.org/A046067/b046067.txt,pending
+5897,22619,11,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+6319,4606,70,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+7013,126113,41,,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+7493,5249,65,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+7651,25368,24,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+7909,2174,14,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+7957,5064,24,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+8423,55157,5,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+8543,5793,33,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+8929,1966,22,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+9323,3013,61,3,Proth congruence checked locally,https://oeis.org/A046067/b046067.txt,yes
+10223,31172165,53,,published prime record; residue checked locally,http://www.prothsearch.com/sierp.html,pending
+10583,2689,25,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+10967,2719,55,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+11479,1702,46,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+12527,2435,59,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+13007,1655,71,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+13787,53135,71,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+14027,40639,31,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+16519,3434,50,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+16817,42155,35,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+16987,2748,12,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+17437,1812,12,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+17597,3799,55,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+17701,2700,36,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+18107,21279,39,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+18203,6141,21,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+19021,2608,16,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+19249,13018586,50,,published prime record; residue checked locally,http://www.prothsearch.com/sierp.html,pending
+20851,10672,16,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+21167,6095,47,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+21901,1540,28,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+22727,1371,3,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+22951,1344,48,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+23701,1780,52,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+23779,5234,50,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+24151,2508,60,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+24769,1514,2,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+25171,2456,8,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+25339,4438,46,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+25343,1989,45,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+25819,111842,26,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+25861,4848,24,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+27653,9167433,33,,published prime record; residue checked locally,http://www.prothsearch.com/sierp.html,pending
+27923,158625,9,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+28433,7830457,25,,published prime record; residue checked locally,http://www.prothsearch.com/sierp.html,pending
+29629,1498,58,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+30091,2184,24,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+31951,3084,60,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+32161,43796,20,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+32393,4365,45,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+32731,1720,64,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+33661,7031232,0,,published prime record; residue checked locally,http://www.prothsearch.com/sierp.html,pending
+34037,1671,15,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+34565,3361,49,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+34711,10464,24,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+34999,462058,34,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+35987,2795,59,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+36781,4824,0,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+36983,38573,53,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+37561,16604,44,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+38029,2778,42,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+39781,176088,48,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+40547,12983,23,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+40571,1673,17,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+41809,1402,34,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+42257,2667,3,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+42409,1506,66,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+43429,4290,42,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+43471,1508,68,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+44131,995972,68,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,pending
+44629,1270,46,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+44903,17913,57,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+45713,1229,5,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+45737,2375,71,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+46157,698207,23,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,pending
+46159,4790,38,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+46187,104907,3,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+46403,3057,33,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+46471,96640,16,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+47179,2918,38,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+47897,61871,23,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+47911,5568,24,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+48091,1476,36,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+48323,1369,1,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+48833,167897,65,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+49219,16102,46,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+50693,32753,65,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+51617,2675,11,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+51917,18031,31,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+52771,9900,36,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+52909,3518,62,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+53941,36944,8,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+54001,16652,20,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+54739,14282,26,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+54767,1337287,31,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,pending
+56543,2501,53,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+57467,1259,35,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+57503,5697,9,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+59569,390454,70,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+60443,95901,69,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+60541,176340,12,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+60737,1411,43,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+60829,6398,62,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+61519,1290,66,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+62093,18353,65,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+62761,15064,16,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+63017,53195,59,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+63379,2070,54,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+64007,26015,23,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+64039,2246,14,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+65057,8899,43,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+65477,5887,55,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+65539,1822,22,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+65567,1013803,43,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,pending
+65623,1746,18,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+65791,2760,24,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+65971,1224,0,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+67193,16249,49,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+67759,10402,34,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+67831,1720,64,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+67913,5773,13,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+68393,1901,29,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+69107,16599,39,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+69109,1157446,46,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,pending
+70261,3048,24,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+71417,26807,23,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+71671,28884,12,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+71869,5130,18,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+72197,2171,11,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+73189,4278,30,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+73253,6889,49,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+73849,1202,50,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+74191,20340,36,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+74221,4188,12,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+74269,167546,2,,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+74959,4274,26,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+75841,31220,44,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+76261,2156,68,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+76759,17446,22,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+76969,3702,30,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+77267,4159,55,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+77341,5076,36,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+77521,3336,24,3,Proth congruence checked locally,enumeration from 1201 through 8000,yes
+77899,43194,66,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
+78181,22024,64,3,Proth congruence checked locally,http://www.prothsearch.com/sierp.html,yes
